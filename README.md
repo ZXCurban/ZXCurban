@@ -1,7 +1,5 @@
 ## Hi! 
 
-I'm a Full-Stack IT Engineer.
-
 I work across backend, infrastructure and networking, building systems and whatever seems interesting at the moment.
 
 ## Core Stack
@@ -19,10 +17,9 @@ I work across backend, infrastructure and networking, building systems and whate
 
 ## Projects
 
-- **ndEngine** - geometric N-dimensional engine and TUI for Linux
-- **NetOrbit** - real-time TUI network visualizer
 - **Metrica ERP** - SaaS platform for business management and analytics
-- **Sstonks_bot** - production Telegram game bot
+- **NetOrbit** - real-time TUI network visualizer
+- **ndEngine** - geometric N-dimensional engine and TUI for Linux
 
 ## Certifications
 
